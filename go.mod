@@ -1,6 +1,6 @@
 module github.com/samber/slog-quickwit
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/samber/go-quickwit v0.1.2
@@ -11,5 +11,5 @@ require (
 require (
 	github.com/samber/lo v1.53.0 // indirect
 	github.com/stretchr/testify v1.10.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
